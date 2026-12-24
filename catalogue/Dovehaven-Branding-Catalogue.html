@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dovehaven | Branding asset catalogue</title>
+<style>
+:root{color-scheme:light;--ink:#183347;--muted:#576b79;--blue:#23516d;--navy:#152e41;--line:#dbe4ea;--paper:#f3f6f8;--green:#126b47;--accent:#087e8b;--radius:15px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.55}a{color:#16668a;text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e8a127;outline-offset:3px}
+header{background:var(--navy);color:#fff;border-bottom:5px solid #7fc6c2}.brandbar{display:flex;align-items:center;gap:18px;justify-content:space-between;max-width:1440px;margin:auto;padding:22px 36px 15px;border-bottom:1px solid #ffffff20}.brandbar img{display:block;width:218px;max-width:48vw;height:auto}.brandbar a{color:#dceef4;overflow-wrap:anywhere;font-size:13px}.hero{max-width:1440px;margin:auto;padding:36px 36px 34px}.hero h1{font-size:clamp(32px,4vw,53px);line-height:1.08;letter-spacing:-1.7px;font-weight:700;margin:0 0 12px}.hero p{color:#c9dce5;max-width:760px;margin:0 0 28px;font-size:16px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{padding:16px 18px;border:1px solid #ffffff29;border-radius:12px;background:#ffffff0a}.stat strong{display:block;font-size:29px;line-height:1.25;letter-spacing:-.9px}.stat span{font-size:13px;color:#c9dce5}.container{max-width:1440px;padding:28px 36px 52px;margin:auto}.source-line{margin:0 0 23px;color:var(--muted);font-size:13px}.source-line a{font-weight:600}.tools{display:grid;grid-template-columns:minmax(220px,2.2fr) minmax(190px,1fr) minmax(150px,.8fr) auto;gap:12px;align-items:end;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 3px 12px #13304407}.tools label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:650;color:var(--muted)}input,select{color:var(--ink);background:#f8fafb;border:1px solid #bacbd6;border-radius:8px;min-width:0;padding:11px 12px;height:45px}button.reset{align-self:end;height:45px;padding:0 19px;background:#fff;border:1px solid #bacbd6;border-radius:8px;color:var(--blue);font-weight:650}.filtersummary{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:23px 0 13px}.filtersummary h2{margin:0;font-size:22px}.filtersummary span{font-size:13px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}.asset{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:0 4px 13px #13304406}.asset[hidden]{display:none}.preview{display:flex;align-items:center;justify-content:center;height:158px;padding:19px;background:repeating-conic-gradient(#e9eff3 0% 25%,#f5f7f9 0% 50%) 50%/18px 18px;position:relative;border-bottom:1px solid var(--line);text-align:center}.preview.dark{background:#19364b}.preview img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}.preview .expand{position:absolute;bottom:7px;right:9px;background:#ffffffda;color:var(--ink);border-radius:6px;padding:1px 6px;font-size:15px}.missing{color:#364e5d;background:#fff;border-radius:4px;padding:6px}.content{padding:18px}.eyeline{display:flex;gap:8px;justify-content:space-between;align-items:flex-start;color:var(--muted);font-size:11px;font-weight:650}.verified{color:var(--green);white-space:nowrap}.dot{display:inline-block;background:#138258;width:7px;height:7px;border-radius:50%;margin:0 3px 1px 0}h3{font-size:19px;line-height:1.25;letter-spacing:-.25px;margin:9px 0 4px}.filename{font:12px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere;margin:0 0 14px}.specs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}.specs span{background:#edf3f6;color:#274a60;border-radius:6px;padding:4px 7px;font-size:11.5px;font-weight:650}.usage{margin:0 0 7px;font-size:14px}.caution{color:var(--muted);font-size:12.5px;margin:0 0 14px}.urlbox{display:flex;align-items:center;border:1px solid #cedce5;border-radius:8px;overflow:hidden;margin:0 0 13px;min-width:0;background:#f7fafb}.urlbox a{min-width:0;flex:1;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:10px 9px}.copy{white-space:nowrap;background:#eaf2f5;border:0;border-left:1px solid #cedce5;color:#24536d;padding:10px 11px;font-weight:650;font-size:12px}.copy:hover,.reset:hover{background:#dbeaf0}.copy.small{border:1px solid #cedce5;border-radius:6px;padding:5px 9px}.copy:active{transform:translateY(1px)}details{border-top:1px solid var(--line)}summary{font-weight:650;color:var(--blue);font-size:13px;cursor:pointer;padding-top:12px}details[open] summary{margin-bottom:13px}.snippet-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;margin:12px 0 7px}.snippet-head:first-child{margin-top:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf3f6;font:11px/1.6 ui-monospace,Consolas,monospace;padding:11px;border-radius:8px;max-height:235px;overflow:auto;margin:0}pre code{font:inherit}.note,.source{font-size:12px;color:var(--muted);margin:9px 0}.optimise{border:1px solid var(--line);border-radius:8px;padding:10px;margin:12px 0 0}.optimise p{margin:7px 0 0;font-size:12.5px}.priority{font-size:11px;font-weight:700;padding:4px 6px;border-radius:4px}.priority.high{background:#ffecd4;color:#784308}.priority.medium{background:#e2edf4;color:#284b6a}.priority.low{background:#e0f1e8;color:#1a5a3a}.no-results{padding:40px;text-align:center;background:white;border:1px solid var(--line);border-radius:15px;color:var(--muted)}.guide{margin:32px 0 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px}.guide h2{font-size:24px;margin:0 0 14px}.guide h3{font-size:17px;margin-top:0}.guide-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px}.guide ul{padding-left:19px;margin:6px 0 0}.guide li{margin-bottom:8px}.guide p{margin:0 0 10px}.guide .recommendation{border-left:4px solid var(--accent);padding:11px 14px;background:#eef7f7;border-radius:0 9px 9px 0;margin:20px 0}.guide .recommendation strong{display:block}.guide .recommendation p{margin:5px 0 0}.proposal{border:1px solid #cbdce4;background:#f6fafb;border-radius:9px;padding:15px;margin-top:19px}.proposal code{overflow-wrap:anywhere}.proposal p:last-child{margin-bottom:0}.footer{color:var(--muted);font-size:12px;max-width:1440px;padding:0 36px 35px;margin:auto}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy);color:white;padding:10px 18px;box-shadow:0 6px 23px #0003;border-radius:9px;z-index:5;max-width:calc(100% - 28px);text-align:center}.toast[hidden],[hidden]{display:none!important}.anchor{scroll-margin-top:16px}nav{display:flex;gap:15px;flex-wrap:wrap;margin:0 0 18px;font-size:13px;font-weight:650}.manualcopy{max-width:min(580px,90vw);border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;color:var(--ink)}.manualcopy::backdrop{background:#0007}.manualcopy textarea{width:100%;min-height:140px;display:block;margin:10px 0;font:12px/1.5 monospace}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{grid-template-columns:1fr 1fr}.stats{gap:10px}}
+@media(max-width:640px){.brandbar{padding:17px 18px;gap:10px;align-items:flex-start}.brandbar a{font-size:11px;text-align:right}.hero{padding:25px 18px}.hero h1{letter-spacing:-1px}.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:12px}.stat strong{font-size:26px}.container{padding:18px 14px 30px}.grid{grid-template-columns:minmax(0,1fr);gap:14px}.tools{grid-template-columns:1fr;padding:15px}.guide-columns{grid-template-columns:1fr}.guide{padding:18px}.footer{padding:0 18px 20px}.filtersummary{align-items:flex-start}.preview{height:160px}}
+@media print{header{background:white;color:#142e42;border-bottom:2px solid #142e42}.brandbar img{background:#19364b;padding:8px}.hero p,.stat span{color:#405566}.stat{border:1px solid #b6c8d2}.tools,nav,.copy,.expand,.toast{display:none!important}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.asset{break-inside:avoid}.container,.hero,.brandbar{padding:15px}.preview{height:100px}.guide{break-before:page}.asset[hidden]{display:block!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brandbar"><img src="https://assets.dovehaven.co.uk/DH_Logo_White.png" alt="Dovehaven" width="1518" height="386"><a href="https://github.com/DHCH14/Email-Assets" target="_blank" rel="noopener">GitHub repository ↗</a></div>
+  <div class="hero">
+    <h1>Branding asset catalogue</h1>
+    <p>Dovehaven Connect &amp; email templates. Find the right logo, banner or background, open the original asset and copy reusable HTML examples.</p>
+    <div class="stats"><div class="stat"><strong>18</strong><span>Images</span></div><div class="stat"><strong>18/18</strong><span>Hosted links verified</span></div><div class="stat"><strong>11.79 MB</strong><span>Repository image size</span></div><div class="stat"><strong>4</strong><span>Images over 1 MB</span></div></div>
+  </div>
+</header>
+<main class="container">
+  <p class="source-line"><strong>Snapshot: 24 December 2026</strong> · <a href="https://github.com/DHCH14/Email-Assets/tree/b7eae421b5fa76b87c9bda74265b1a65364057c7" target="_blank" rel="noopener">main @ b7eae42</a> · All hosted URLs opened as images in a browser. File sizes are repository bytes (decimal KB/MB), not transfer sizes.</p>
+  <nav><a href="#assets">Browse assets</a><a href="#guidance">Implementation guidance</a><a href="#proposal">Proposed changes</a></nav>
+  <p class="note">Previews load from the live custom domain and require Internet access. Verification is a point-in-time check, not proof of current award entitlement, HTTP headers or byte-for-byte identity with the GitHub blob.</p>
+  <section id="assets" class="anchor" aria-label="Find assets">
+    <div class="tools">
+      <label>Search assets<input id="search" type="search" placeholder="Search e.g. Recruitment, veteran, icon" autocomplete="off"></label>
+      <label>Category<select id="category"><option value="">All categories (18)</option><option value="Core branding">Core branding (4)</option><option value="Standard banners">Standard banners (2)</option><option value="Accreditation &amp; awards">Accreditation &amp; awards (10)</option><option value="Regulatory branding">Regulatory branding (1)</option><option value="Backgrounds">Backgrounds (1)</option></select></label>
+      <label>Sort by<select id="sort"><option value="group">Category, A–Z</option><option value="name">Filename, A–Z</option><option value="largest">Largest first</option><option value="smallest">Smallest first</option></select></label>
+      <button type="button" class="reset" id="reset">Reset</button>
+    </div>
+    <div class="filtersummary"><h2>Assets</h2><span id="count" role="status" aria-live="polite">Showing 18 of 18 assets</span></div>
+    <div class="grid" id="grid"><article class="asset" data-category="Core branding" data-size="15462" data-name="dh_icon_white.png" data-search="dovehaven white icon dh_icon_white.png core branding compact dark navigation, sidebar or internal webapp header; suitable for a small dark-backed email mark. use on a dark, high-contrast background; retain aspect ratio.">
+      <a class="preview dark" href="https://assets.dovehaven.co.uk/DH_Icon_White.png" target="_blank" rel="noopener" aria-label="Open Dovehaven white icon full size">
+        <img src="https://assets.dovehaven.co.uk/DH_Icon_White.png" width="242" height="386" alt="Dovehaven white icon" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Core branding</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dovehaven white icon</h3>
+        <p class="filename">DH_Icon_White.png</p>
+        <div class="specs"><span>PNG</span><span>242 × 386 px</span><span>15.5 KB</span></div>
+        <p class="usage">Compact dark navigation, sidebar or internal webapp header; suitable for a small dark-backed email mark.</p><p class="caution">Use on a dark, high-contrast background; retain aspect ratio.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/DH_Icon_White.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/DH_Icon_White.png">https://assets.dovehaven.co.uk/DH_Icon_White.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/DH_Icon_White.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;242&quot; height=&quot;386&quot; style=&quot;width:100%;max-width:48px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;">Copy HTML</button></div>
+            <pre><code>&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;242&quot; height=&quot;386&quot; style=&quot;width:100%;max-width:48px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;36&quot; height=&quot;57&quot; style=&quot;display:block;width:36px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;">Copy HTML</button></div>
+            <pre><code>&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;36&quot; height=&quot;57&quot; style=&quot;display:block;width:36px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority low">Low priority</span><p>Already lightweight. Retain original PNG; use this variant at 24–48 px. Only add an approved vector or optimised PNG if it provides a real benefit.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/DH_Icon_White.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 15,462 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Core branding" data-size="13854" data-name="dh_icon_white_small.png" data-search="dovehaven white icon (small) dh_icon_white_small.png core branding preferred small raster mark for tight sidebar, application shortcut or footer placements. use on a dark background; avoid displaying larger than its native size.">
+      <a class="preview dark" href="https://assets.dovehaven.co.uk/DH_Icon_White_Small.png" target="_blank" rel="noopener" aria-label="Open Dovehaven white icon (small) full size">
+        <img src="https://assets.dovehaven.co.uk/DH_Icon_White_Small.png" width="159" height="260" alt="Dovehaven white icon (small)" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Core branding</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dovehaven white icon (small)</h3>
+        <p class="filename">DH_Icon_White_Small.png</p>
+        <div class="specs"><span>PNG</span><span>159 × 260 px</span><span>13.9 KB</span></div>
+        <p class="usage">Preferred small raster mark for tight sidebar, application shortcut or footer placements.</p><p class="caution">Use on a dark background; avoid displaying larger than its native size.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/DH_Icon_White_Small.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/DH_Icon_White_Small.png">https://assets.dovehaven.co.uk/DH_Icon_White_Small.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/DH_Icon_White_Small.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_Small.png&quot; alt=&quot;Dovehaven&quot; width=&quot;159&quot; height=&quot;260&quot; style=&quot;width:100%;max-width:48px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;">Copy HTML</button></div>
+            <pre><code>&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_Small.png&quot; alt=&quot;Dovehaven&quot; width=&quot;159&quot; height=&quot;260&quot; style=&quot;width:100%;max-width:48px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_Small.png&quot; alt=&quot;Dovehaven&quot; width=&quot;36&quot; height=&quot;59&quot; style=&quot;display:block;width:36px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;">Copy HTML</button></div>
+            <pre><code>&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_Small.png&quot; alt=&quot;Dovehaven&quot; width=&quot;36&quot; height=&quot;59&quot; style=&quot;display:block;width:36px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority low">Low priority</span><p>Already lightweight. Retain original PNG; use this variant at 24–48 px. Only add an approved vector or optimised PNG if it provides a real benefit.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/DH_Icon_White_Small.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 13,854 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Core branding" data-size="16913" data-name="dh_icon_white_v3.png" data-search="dovehaven white icon (v3) dh_icon_white_v3.png core branding alternative larger white mark for high-density displays, dark title cards or webapp navigation. compare with other icon versions before choosing a standard; no existing variant is deprecated.">
+      <a class="preview dark" href="https://assets.dovehaven.co.uk/DH_Icon_White_v3.png" target="_blank" rel="noopener" aria-label="Open Dovehaven white icon (v3) full size">
+        <img src="https://assets.dovehaven.co.uk/DH_Icon_White_v3.png" width="323" height="516" alt="Dovehaven white icon (v3)" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Core branding</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dovehaven white icon (v3)</h3>
+        <p class="filename">DH_Icon_White_v3.png</p>
+        <div class="specs"><span>PNG</span><span>323 × 516 px</span><span>16.9 KB</span></div>
+        <p class="usage">Alternative larger white mark for high-density displays, dark title cards or webapp navigation.</p><p class="caution">Compare with other icon versions before choosing a standard; no existing variant is deprecated.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/DH_Icon_White_v3.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/DH_Icon_White_v3.png">https://assets.dovehaven.co.uk/DH_Icon_White_v3.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/DH_Icon_White_v3.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_v3.png&quot; alt=&quot;Dovehaven&quot; width=&quot;323&quot; height=&quot;516&quot; style=&quot;width:100%;max-width:48px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;">Copy HTML</button></div>
+            <pre><code>&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_v3.png&quot; alt=&quot;Dovehaven&quot; width=&quot;323&quot; height=&quot;516&quot; style=&quot;width:100%;max-width:48px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_v3.png&quot; alt=&quot;Dovehaven&quot; width=&quot;36&quot; height=&quot;58&quot; style=&quot;display:block;width:36px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;">Copy HTML</button></div>
+            <pre><code>&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Icon_White_v3.png&quot; alt=&quot;Dovehaven&quot; width=&quot;36&quot; height=&quot;58&quot; style=&quot;display:block;width:36px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority low">Low priority</span><p>Already lightweight. Retain original PNG; use this variant at 24–48 px. Only add an approved vector or optimised PNG if it provides a real benefit.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/DH_Icon_White_v3.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 16,913 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Core branding" data-size="71491" data-name="dh_logo_white.png" data-search="dovehaven white logo dh_logo_white.png core branding full-width brand lockup for dovehaven connect header, dark title card or dark-backed signature header. use on a dark background. preserve clear space and do not stretch.">
+      <a class="preview dark" href="https://assets.dovehaven.co.uk/DH_Logo_White.png" target="_blank" rel="noopener" aria-label="Open Dovehaven white logo full size">
+        <img src="https://assets.dovehaven.co.uk/DH_Logo_White.png" width="1518" height="386" alt="Dovehaven white logo" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Core branding</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dovehaven white logo</h3>
+        <p class="filename">DH_Logo_White.png</p>
+        <div class="specs"><span>PNG</span><span>1,518 × 386 px</span><span>71.5 KB</span></div>
+        <p class="usage">Full-width brand lockup for Dovehaven Connect header, dark title card or dark-backed signature header.</p><p class="caution">Use on a dark background. Preserve clear space and do not stretch.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/DH_Logo_White.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/DH_Logo_White.png">https://assets.dovehaven.co.uk/DH_Logo_White.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/DH_Logo_White.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Logo_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;1518&quot; height=&quot;386&quot; style=&quot;width:100%;max-width:240px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;">Copy HTML</button></div>
+            <pre><code>&lt;div style=&quot;background:#19364b;padding:8px;display:inline-block;&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Logo_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;1518&quot; height=&quot;386&quot; style=&quot;width:100%;max-width:240px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/div&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Logo_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;240&quot; height=&quot;61&quot; style=&quot;display:block;width:240px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;">Copy HTML</button></div>
+            <pre><code>&lt;table role=&quot;presentation&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#19364b&quot;&gt;
+  &lt;img src=&quot;https://assets.dovehaven.co.uk/DH_Logo_White.png&quot; alt=&quot;Dovehaven&quot; width=&quot;240&quot; height=&quot;61&quot; style=&quot;display:block;width:240px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority low">Low priority</span><p>Retain transparent PNG; consider a 480 px-wide PNG derivative for a 240 px header or signature. Preserve sharp text and alpha.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/DH_Logo_White.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 71,491 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Standard banners" data-size="623390" data-name="default-banner.png" data-search="default banner default-banner.png standard banners default support services / general home signature where no additional badge is required; optional values strip on connect. use as the safe default where approved; keep the accompanying email text accessible.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Default-Banner.png" target="_blank" rel="noopener" aria-label="Open Default banner full size">
+        <img src="https://assets.dovehaven.co.uk/Default-Banner.png" width="2500" height="625" alt="Default banner" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Standard banners</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Default banner</h3>
+        <p class="filename">Default-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>2,500 × 625 px</span><span>623.4 KB</span></div>
+        <p class="usage">Default Support Services / general home signature where no additional badge is required; optional values strip on Connect.</p><p class="caution">Use as the safe default where approved; keep the accompanying email text accessible.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Default-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Default-Banner.png">https://assets.dovehaven.co.uk/Default-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Default-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Default-Banner.png&quot; alt=&quot;Dovehaven Cares — Default banner&quot; width=&quot;2500&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Default-Banner.png&quot; alt=&quot;Dovehaven Cares — Default banner&quot; width=&quot;2500&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Default-Banner.png&quot; alt=&quot;Dovehaven Cares — Default banner&quot; width=&quot;600&quot; height=&quot;150&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Default-Banner.png&quot; alt=&quot;Dovehaven Cares — Default banner&quot; width=&quot;600&quot; height=&quot;150&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Default-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 623,390 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Standard banners" data-size="709081" data-name="recruitment-banner.png" data-search="recruitment banner recruitment-banner.png standard banners recruitment team signatures, recruitment campaign email and recruitment-related connect page. assign at department level rather than globally; keep campaign links as accessible text.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Recruitment-Banner.png" target="_blank" rel="noopener" aria-label="Open Recruitment banner full size">
+        <img src="https://assets.dovehaven.co.uk/Recruitment-Banner.png" width="2500" height="625" alt="Recruitment banner" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Standard banners</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Recruitment banner</h3>
+        <p class="filename">Recruitment-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>2,500 × 625 px</span><span>709.1 KB</span></div>
+        <p class="usage">Recruitment team signatures, recruitment campaign email and recruitment-related Connect page.</p><p class="caution">Assign at department level rather than globally; keep campaign links as accessible text.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Recruitment-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Recruitment-Banner.png">https://assets.dovehaven.co.uk/Recruitment-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Recruitment-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Recruitment-Banner.png&quot; alt=&quot;Dovehaven Cares — Recruitment banner&quot; width=&quot;2500&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Recruitment-Banner.png&quot; alt=&quot;Dovehaven Cares — Recruitment banner&quot; width=&quot;2500&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Recruitment-Banner.png&quot; alt=&quot;Dovehaven Cares — Recruitment banner&quot; width=&quot;600&quot; height=&quot;150&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Recruitment-Banner.png&quot; alt=&quot;Dovehaven Cares — Recruitment banner&quot; width=&quot;600&quot; height=&quot;150&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Recruitment-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 709,081 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="1125232" data-name="approved-provider-&amp;-stars-care-home-banner.png" data-search="approved provider &amp; stars care home approved-provider-&amp;-stars-care-home-banner.png accreditation &amp; awards approved-provider and stars care home combination for eligible home signatures; optionally approved recognition on the home&#x27;s connect page. confirm both statuses and any usage terms; do not use globally.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png" target="_blank" rel="noopener" aria-label="Open Approved provider &amp; Stars care home full size">
+        <img src="https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png" width="3775" height="625" alt="Approved provider &amp; Stars care home" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Approved provider &amp; Stars care home</h3>
+        <p class="filename">Approved-Provider-&amp;-Stars-Care-Home-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,775 × 625 px</span><span>1.13 MB</span></div>
+        <p class="usage">Approved-provider and Stars care home combination for eligible home signatures; optionally approved recognition on the home&#x27;s Connect page.</p><p class="caution">Confirm both statuses and any usage terms; do not use globally.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png">https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider &amp;amp; Stars care home&quot; width=&quot;3775&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider &amp;amp; Stars care home&quot; width=&quot;3775&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider &amp;amp; Stars care home&quot; width=&quot;600&quot; height=&quot;99&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-%26-Stars-Care-Home-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider &amp;amp; Stars care home&quot; width=&quot;600&quot; height=&quot;99&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Approved-Provider-&amp;-Stars-Care-Home-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 1,125,232 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="826185" data-name="approved-provider-banner.png" data-search="approved provider approved-provider-banner.png accreditation &amp; awards home-specific signature when approved-provider status applies; optional recognition on a home page. confirm current provider approval and the permitted use of the mark.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Approved-Provider-Banner.png" target="_blank" rel="noopener" aria-label="Open Approved provider full size">
+        <img src="https://assets.dovehaven.co.uk/Approved-Provider-Banner.png" width="3150" height="625" alt="Approved provider" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Approved provider</h3>
+        <p class="filename">Approved-Provider-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,150 × 625 px</span><span>826.2 KB</span></div>
+        <p class="usage">Home-specific signature when approved-provider status applies; optional recognition on a home page.</p><p class="caution">Confirm current provider approval and the permitted use of the mark.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Approved-Provider-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Approved-Provider-Banner.png">https://assets.dovehaven.co.uk/Approved-Provider-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Approved-Provider-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider&quot; width=&quot;3150&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider&quot; width=&quot;3150&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Approved-Provider-Banner.png&quot; alt=&quot;Dovehaven Cares — Approved provider&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Approved-Provider-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 826,185 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="1170646" data-name="dementia-awards-&amp;-laingbuisoon_banner.png" data-search="dementia awards &amp; laingbuisson dementia-awards-&amp;-laingbuisoon_banner.png accreditation &amp; awards combined recognition banner for a home or department entitled to both marks. confirm award year, status and rights for both marks. existing filename spelling is intentionally preserved.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png" target="_blank" rel="noopener" aria-label="Open Dementia awards &amp; LaingBuisson full size">
+        <img src="https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png" width="3777" height="625" alt="Dementia awards &amp; LaingBuisson" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dementia awards &amp; LaingBuisson</h3>
+        <p class="filename">Dementia-Awards-&amp;-LaingBuisoon_Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,777 × 625 px</span><span>1.17 MB</span></div>
+        <p class="usage">Combined recognition banner for a home or department entitled to both marks.</p><p class="caution">Confirm award year, status and rights for both marks. Existing filename spelling is intentionally preserved.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png">https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards &amp;amp; LaingBuisson&quot; width=&quot;3777&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards &amp;amp; LaingBuisson&quot; width=&quot;3777&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards &amp;amp; LaingBuisson&quot; width=&quot;600&quot; height=&quot;99&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-%26-LaingBuisoon_Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards &amp;amp; LaingBuisson&quot; width=&quot;600&quot; height=&quot;99&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Dementia-Awards-&amp;-LaingBuisoon_Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 1,170,646 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="820403" data-name="dementia-awards-banner.png" data-search="dementia awards dementia-awards-banner.png accreditation &amp; awards signature or home-specific recognition for the appropriate dementia award recipient. confirm award and year; never assign estate-wide automatically.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png" target="_blank" rel="noopener" aria-label="Open Dementia awards full size">
+        <img src="https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png" width="3150" height="625" alt="Dementia awards" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dementia awards</h3>
+        <p class="filename">Dementia-Awards-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,150 × 625 px</span><span>820.4 KB</span></div>
+        <p class="usage">Signature or home-specific recognition for the appropriate dementia award recipient.</p><p class="caution">Confirm award and year; never assign estate-wide automatically.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png">https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards&quot; width=&quot;3150&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards&quot; width=&quot;3150&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Dementia-Awards-Banner.png&quot; alt=&quot;Dovehaven Cares — Dementia awards&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Dementia-Awards-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 820,403 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="874798" data-name="hiv-&amp;-veteran-banner.png" data-search="hiv &amp; veteran hiv-&amp;-veteran-banner.png accreditation &amp; awards signature for a home eligible to display both hiv and veteran-related marks; optional home-specific connect recognition. verify exact accreditation names and current eligibility before use.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png" target="_blank" rel="noopener" aria-label="Open HIV &amp; veteran full size">
+        <img src="https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png" width="4136" height="625" alt="HIV &amp; veteran" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>HIV &amp; veteran</h3>
+        <p class="filename">HIV-&amp;-Veteran-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>4,136 × 625 px</span><span>874.8 KB</span></div>
+        <p class="usage">Signature for a home eligible to display both HIV and veteran-related marks; optional home-specific Connect recognition.</p><p class="caution">Verify exact accreditation names and current eligibility before use.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png">https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV &amp;amp; veteran&quot; width=&quot;4136&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV &amp;amp; veteran&quot; width=&quot;4136&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV &amp;amp; veteran&quot; width=&quot;600&quot; height=&quot;91&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-%26-Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV &amp;amp; veteran&quot; width=&quot;600&quot; height=&quot;91&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/HIV-&amp;-Veteran-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 874,798 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="739299" data-name="hiv-banner.png" data-search="hiv hiv-banner.png accreditation &amp; awards home-specific signature or recognition where hiv-related accreditation applies. verify current eligibility and exact wording; avoid unrelated use.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/HIV-Banner.png" target="_blank" rel="noopener" aria-label="Open HIV full size">
+        <img src="https://assets.dovehaven.co.uk/HIV-Banner.png" width="3486" height="625" alt="HIV" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>HIV</h3>
+        <p class="filename">HIV-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,486 × 625 px</span><span>739.3 KB</span></div>
+        <p class="usage">Home-specific signature or recognition where HIV-related accreditation applies.</p><p class="caution">Verify current eligibility and exact wording; avoid unrelated use.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/HIV-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/HIV-Banner.png">https://assets.dovehaven.co.uk/HIV-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/HIV-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV&quot; width=&quot;3486&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV&quot; width=&quot;3486&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV&quot; width=&quot;600&quot; height=&quot;108&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/HIV-Banner.png&quot; alt=&quot;Dovehaven Cares — HIV&quot; width=&quot;600&quot; height=&quot;108&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/HIV-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 739,299 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="1068673" data-name="stars-awards-2026-banner.png" data-search="stars awards 2026 stars-awards-2026-banner.png accreditation &amp; awards recognition for eligible 2026 stars award recipients, in the appropriate home or team signature. confirm the exact award status shown in the artwork and its continued permitted usage.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png" target="_blank" rel="noopener" aria-label="Open Stars awards 2026 full size">
+        <img src="https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png" width="3150" height="625" alt="Stars awards 2026" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Stars awards 2026</h3>
+        <p class="filename">Stars-Awards-2026-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,150 × 625 px</span><span>1.07 MB</span></div>
+        <p class="usage">Recognition for eligible 2026 Stars award recipients, in the appropriate home or team signature.</p><p class="caution">Confirm the exact award status shown in the artwork and its continued permitted usage.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png">https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Stars awards 2026&quot; width=&quot;3150&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Stars awards 2026&quot; width=&quot;3150&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Stars awards 2026&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Stars-Awards-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Stars awards 2026&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Stars-Awards-2026-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 1,068,673 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="939056" data-name="veteran-&amp;-stars-banner.png" data-search="veteran &amp; stars veteran-&amp;-stars-banner.png accreditation &amp; awards combined banner for a home entitled to both veteran and stars marks. verify both criteria, year and winner/finalist wording before deployment.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png" target="_blank" rel="noopener" aria-label="Open Veteran &amp; Stars full size">
+        <img src="https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png" width="3918" height="625" alt="Veteran &amp; Stars" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Veteran &amp; Stars</h3>
+        <p class="filename">Veteran-&amp;-Stars-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,918 × 625 px</span><span>939.1 KB</span></div>
+        <p class="usage">Combined banner for a home entitled to both veteran and Stars marks.</p><p class="caution">Verify both criteria, year and winner/finalist wording before deployment.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png">https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars&quot; width=&quot;3918&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars&quot; width=&quot;3918&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars&quot; width=&quot;600&quot; height=&quot;96&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-%26-Stars-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars&quot; width=&quot;600&quot; height=&quot;96&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Veteran-&amp;-Stars-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 939,056 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="1488054" data-name="veteran-and-stars-winner-2026-banner.png" data-search="veteran &amp; stars winner 2026 veteran-and-stars-winner-2026-banner.png accreditation &amp; awards signature and recognition for the home authorised to display the veteran mark and 2026 stars of dementia care awards winner mark. verify winner and home eligibility; never use for finalists or unawarded homes.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png" target="_blank" rel="noopener" aria-label="Open Veteran &amp; Stars winner 2026 full size">
+        <img src="https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png" width="3794" height="625" alt="Veteran &amp; Stars winner 2026" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Veteran &amp; Stars winner 2026</h3>
+        <p class="filename">Veteran-and-Stars-Winner-2026-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,794 × 625 px</span><span>1.49 MB</span></div>
+        <p class="usage">Signature and recognition for the home authorised to display the veteran mark and 2026 Stars of Dementia Care Awards winner mark.</p><p class="caution">Verify winner and home eligibility; never use for finalists or unawarded homes.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png">https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars winner 2026&quot; width=&quot;3794&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars winner 2026&quot; width=&quot;3794&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars winner 2026&quot; width=&quot;600&quot; height=&quot;99&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-and-Stars-Winner-2026-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran &amp;amp; Stars winner 2026&quot; width=&quot;600&quot; height=&quot;99&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Veteran-and-Stars-Winner-2026-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 1,488,054 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Accreditation &amp; awards" data-size="843601" data-name="veteran-banner.png" data-search="veteran veteran-banner.png accreditation &amp; awards veteran-friendly care home recognition in signatures or home-specific connect pages. use only for currently eligible homes, with brand approval.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/Veteran-Banner.png" target="_blank" rel="noopener" aria-label="Open Veteran full size">
+        <img src="https://assets.dovehaven.co.uk/Veteran-Banner.png" width="3160" height="625" alt="Veteran" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Accreditation &amp; awards</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Veteran</h3>
+        <p class="filename">Veteran-Banner.png</p>
+        <div class="specs"><span>PNG</span><span>3,160 × 625 px</span><span>843.6 KB</span></div>
+        <p class="usage">Veteran-friendly care home recognition in signatures or home-specific Connect pages.</p><p class="caution">Use only for currently eligible homes, with brand approval.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/Veteran-Banner.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/Veteran-Banner.png">https://assets.dovehaven.co.uk/Veteran-Banner.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/Veteran-Banner.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran&quot; width=&quot;3160&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran&quot; width=&quot;3160&quot; height=&quot;625&quot; style=&quot;width:100%;max-width:800px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/Veteran-Banner.png&quot; alt=&quot;Dovehaven Cares — Veteran&quot; width=&quot;600&quot; height=&quot;119&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Suggested starting display width; test in Outlook (classic/new), web and mobile.</p>
+            <div class="optimise"><span class="priority high">High priority</span><p>Add a 1200 px-wide PNG derivative for 600 px email display; target 100–150 KB where legible. For Connect, trial a 1600 px-wide WebP with PNG fallback. Preserve every badge and review text at actual display size.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/Veteran-Banner.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 843,601 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Regulatory branding" data-size="221868" data-name="cqclogo.png" data-search="cqc logo cqclogo.png regulatory branding only for an approved regulatory reference or contextual cqc information on connect. avoid as a generic signature flourish. confirm cqc brand permissions and wording; never imply cqc endorsement or rating.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/CQCLogo.png" target="_blank" rel="noopener" aria-label="Open CQC logo full size">
+        <img src="https://assets.dovehaven.co.uk/CQCLogo.png" width="3840" height="1228" alt="CQC logo" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Regulatory branding</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>CQC logo</h3>
+        <p class="filename">CQCLogo.png</p>
+        <div class="specs"><span>PNG</span><span>3,840 × 1,228 px</span><span>221.9 KB</span></div>
+        <p class="usage">Only for an approved regulatory reference or contextual CQC information on Connect. Avoid as a generic signature flourish.</p><p class="caution">Confirm CQC brand permissions and wording; never imply CQC endorsement or rating.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/CQCLogo.png" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/CQCLogo.png">https://assets.dovehaven.co.uk/CQCLogo.png</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/CQCLogo.png">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/CQCLogo.png&quot; alt=&quot;CQC logo&quot; width=&quot;3840&quot; height=&quot;1228&quot; style=&quot;width:100%;max-width:240px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/CQCLogo.png&quot; alt=&quot;CQC logo&quot; width=&quot;3840&quot; height=&quot;1228&quot; style=&quot;width:100%;max-width:240px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/CQCLogo.png&quot; alt=&quot;CQC logo&quot; width=&quot;180&quot; height=&quot;58&quot; style=&quot;display:block;width:180px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/CQCLogo.png&quot; alt=&quot;CQC logo&quot; width=&quot;180&quot; height=&quot;58&quot; style=&quot;display:block;width:180px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Use only with approval.</p>
+            <div class="optimise"><span class="priority medium">Medium priority</span><p>Create a permitted 480 px-wide PNG for web (360 px for email if approved), aim for under 50 KB. Preserve the regulator&#x27;s required clear space and proportions.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/CQCLogo.png" target="_blank" rel="noopener">View repository file</a> · Exact size: 221,868 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="asset" data-category="Backgrounds" data-size="218935" data-name="dovehavenbackground.jpg" data-search="dovehaven background dovehavenbackground.jpg backgrounds decorative webapp hero, page background or internal desktop-style visual; not a default email signature asset. apply a contrast overlay behind text and avoid essential information in the background.">
+      <a class="preview" href="https://assets.dovehaven.co.uk/DovehavenBackground.jpg" target="_blank" rel="noopener" aria-label="Open Dovehaven background full size">
+        <img src="https://assets.dovehaven.co.uk/DovehavenBackground.jpg" width="3840" height="2160" alt="Dovehaven background" loading="lazy" decoding="async">
+        <span class="missing" hidden>Preview could not load. Open hosted image.</span>
+        <span class="expand">↗</span>
+      </a>
+      <div class="content">
+        <div class="eyeline"><span>Backgrounds</span><span class="verified"><span class="dot"></span> Verified</span></div>
+        <h3>Dovehaven background</h3>
+        <p class="filename">DovehavenBackground.jpg</p>
+        <div class="specs"><span>JPG</span><span>3,840 × 2,160 px</span><span>218.9 KB</span></div>
+        <p class="usage">Decorative webapp hero, page background or internal desktop-style visual; not a default email signature asset.</p><p class="caution">Apply a contrast overlay behind text and avoid essential information in the background.</p>
+        <div class="urlbox"><a href="https://assets.dovehaven.co.uk/DovehavenBackground.jpg" target="_blank" rel="noopener" title="https://assets.dovehaven.co.uk/DovehavenBackground.jpg">https://assets.dovehaven.co.uk/DovehavenBackground.jpg</a><button type="button" class="copy" data-copy="https://assets.dovehaven.co.uk/DovehavenBackground.jpg">Copy URL</button></div>
+        <details><summary>HTML snippets &amp; optimisation</summary>
+          <div class="details-body">
+            <div class="snippet-head"><strong>Connect / SPFx</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/DovehavenBackground.jpg&quot; alt=&quot;&quot; width=&quot;3840&quot; height=&quot;2160&quot; style=&quot;width:100%;max-width:1200px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/DovehavenBackground.jpg&quot; alt=&quot;&quot; width=&quot;3840&quot; height=&quot;2160&quot; style=&quot;width:100%;max-width:1200px;height:auto;object-fit:contain;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</code></pre>
+            <div class="snippet-head"><strong>Email template</strong><button class="copy small" data-copy="&lt;img src=&quot;https://assets.dovehaven.co.uk/DovehavenBackground.jpg&quot; alt=&quot;&quot; width=&quot;600&quot; height=&quot;338&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;">Copy HTML</button></div>
+            <pre><code>&lt;img src=&quot;https://assets.dovehaven.co.uk/DovehavenBackground.jpg&quot; alt=&quot;&quot; width=&quot;600&quot; height=&quot;338&quot; style=&quot;display:block;width:600px;max-width:100%;height:auto;border:0;outline:none;text-decoration:none;&quot;&gt;</code></pre><p class="note">Not recommended as an email background; this is only an optional decorative inline image example.</p>
+            <div class="optimise"><span class="priority medium">Medium priority</span><p>Retain 4K original; add 1920 px and 1280 px WebP or AVIF derivatives for web, with JPEG fallback. Target 100–150 KB subject to visual QA.</p></div>
+            <p class="source"><a href="https://github.com/DHCH14/Email-Assets/blob/main/DovehavenBackground.jpg" target="_blank" rel="noopener">View repository file</a> · Exact size: 218,935 bytes</p>
+          </div>
+        </details>
+      </div>
+    </article></div>
+    <p id="empty" class="no-results" hidden>No matching assets. Clear the search term or choose another category.</p>
+    <noscript><p class="note">JavaScript is disabled. All assets and their HTML snippets remain readable; use your browser's Find and copy features.</p></noscript>
+  </section>
+  <section id="guidance" class="guide anchor">
+    <h2>Implementation guidance</h2>
+    <div class="guide-columns">
+      <div>
+        <h3>Dovehaven Connect</h3>
+        <ul>
+          <li>Use the small white icon in dark sidebars and the full white logo in dark header/title cards. Use text labels for navigation.</li>
+          <li>Use absolute HTTPS sources, intrinsic dimensions and responsive sizing. Lazy-load only below the fold; consider eager loading the primary header.</li>
+          <li>Use the 4K background decoratively, with a dark/contrast overlay behind text. Add smaller web variants after review.</li>
+          <li>For SPFx, place asset URLs in one shared configuration or list keyed by stable asset IDs; avoid hard-coding URLs across webparts. If a SharePoint surface cleans HTML, use its native image control or approved SPFx rendering.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Email templates</h3>
+        <ul>
+          <li>Use the default banner for approved general signatures and Recruitment for the Recruitment department. Map award and accreditation variants only to eligible homes/users.</li>
+          <li>Use PNG/JPEG with width and height attributes, inline styles, meaningful alt text and essential contact/claim information as real text. External images may be blocked.</li>
+          <li>Plan signature inheritance: default → department → home → individual exception. Store approvals and review dates outside the public repository.</li>
+          <li>Test classic Outlook (Windows), new Outlook, Outlook on the web, mobile, blocked images and dark mode. Avoid CSS backgrounds, SVG/WebP and base64 images in email templates.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="recommendation"><strong>Optimisation priority: 12 email banners total 11.23 MB</strong><p>Propose 1200 px-wide PNG derivatives for 600 px-wide email display, targeting 100–150 KB each only where the text and badges remain legible. Trial web-only WebP (PNG fallback); for the background, test 1280 px and 1920 px derivatives. Keep the originals. No compression has been performed or benchmarked.</p></div>
+    <p><strong>Preserve trust and accessibility:</strong> treat accreditation, year, winner/finalist and regulatory branding as approval-controlled. Do not assume the filename indicates current entitlement. Keep official third-party marks unaltered and verify their permitted use. Preview backgrounds and suggested display widths are recommendations, not authoritative brand standards.</p>
+    <div id="proposal" class="proposal anchor">
+      <h3>Proposed repository changes — for approval</h3>
+      <ul><li>Replace the heading-only <code>README.md</code> with a documented visual index.</li><li>Add <code>catalogue/Dovehaven-Branding-Catalogue.html</code> and <code>catalogue/Dovehaven-Branding-Assets.csv</code> on a review branch.</li><li>Keep all 18 existing image paths, casing, files and <code>CNAME</code> unchanged.</li><li>Optional later change: create new derivatives under <code>optimised/</code> (not live yet); obtain separate approval before migrating consumers.</li></ul>
+      <p><strong>No repository changes have been applied.</strong> Existing ampersands are URL-encoded as <code>%26</code> in the verified URLs; this does not rename the original files.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer">Source: <a href="https://github.com/DHCH14/Email-Assets/tree/b7eae421b5fa76b87c9bda74265b1a65364057c7" target="_blank" rel="noopener">DHCH14/Email-Assets repository snapshot</a> · CNAME: <a href="https://assets.dovehaven.co.uk" target="_blank" rel="noopener">assets.dovehaven.co.uk</a>. Reviewed 24 December 2026.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="manual" class="manualcopy"><form method="dialog"><h3>Copy manually</h3><p>Clipboard access is unavailable. Select and copy this value.</p><textarea readonly id="manualText" aria-label="Text to copy"></textarea><button class="copy small" type="submit">Close</button></form></dialog>
+<script>
+(() => {
+  'use strict';
+  const grid=document.querySelector('#grid'), cards=[...grid.querySelectorAll('.asset')], search=document.querySelector('#search'), category=document.querySelector('#category'), sort=document.querySelector('#sort'), count=document.querySelector('#count'), empty=document.querySelector('#empty'), toast=document.querySelector('#toast');
+  function refresh(){
+    const q=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean), c=category.value;
+    let items=cards.slice();
+    if(sort.value==='name')items.sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name));
+    if(sort.value==='largest')items.sort((a,b)=>Number(b.dataset.size)-Number(a.dataset.size));
+    if(sort.value==='smallest')items.sort((a,b)=>Number(a.dataset.size)-Number(b.dataset.size));
+    let visible=0;
+    items.forEach(card=>{card.hidden=!(q.every(term=>card.dataset.search.includes(term))&&(!c||card.dataset.category===c));if(!card.hidden)visible++;grid.appendChild(card);});
+    count.textContent='Showing '+visible+' of '+cards.length+' assets';empty.hidden=visible!==0;
+  }
+  search.addEventListener('input',refresh);category.addEventListener('change',refresh);sort.addEventListener('change',refresh);document.querySelector('#reset').addEventListener('click',()=>{search.value='';category.value='';sort.value='group';refresh();search.focus();});
+  let timer;
+  function flash(message){toast.textContent=message;toast.hidden=false;clearTimeout(timer);timer=setTimeout(()=>toast.hidden=true,2400);}
+  async function copyText(value){
+    try {await navigator.clipboard.writeText(value);flash('Copied to clipboard');return;}catch(e){}
+    const field=document.createElement('textarea');field.value=value;field.style.position='fixed';field.style.left='-10000px';document.body.appendChild(field);field.select();let success=false;try{success=document.execCommand('copy');}catch(e){}field.remove();
+    if(success){flash('Copied to clipboard');return;}
+    const dialog=document.querySelector('#manual'), text=document.querySelector('#manualText');text.value=value;
+    if(typeof dialog.showModal==='function'){dialog.showModal();text.focus();text.select();}else window.prompt('Copy this value:',value);
+  }
+  document.addEventListener('click',event=>{const btn=event.target.closest('[data-copy]');if(btn)copyText(btn.dataset.copy);});
+  grid.querySelectorAll('.preview img').forEach(img=>{
+    const failed=()=>{img.hidden=true;img.parentElement.querySelector('.missing').hidden=false;};
+    img.addEventListener('error',failed);if(img.complete&&!img.naturalWidth)failed();
+  });
+})();
+</script>
+</body>
+</html>
